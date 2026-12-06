@@ -1,6 +1,16 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T18:57:28.377867+00:00",
+  "generatedAt": "2026-12-06T18:57:57.984107+00:00",
   "files": [
+    {
+      "path": "Files/docs/dn148.ठहर_अन्तिम-V2.rtf",
+      "folder": "docs",
+      "name": "dn148.ठहर_अन्तिम-V2.rtf",
+      "extension": "rtf",
+      "size": 116179,
+      "updatedAt": "2026-12-07T00:42:41+05:45",
+      "uploadedAt": "2026-12-07T00:42:41+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/images/20261204_174201.heic",
       "folder": "images",
