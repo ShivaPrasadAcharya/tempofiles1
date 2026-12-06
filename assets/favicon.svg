@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Temporary files 1</title>
+  <rect width="64" height="64" rx="13" fill="#0b484d"/>
+  <path fill="#fbc76b" d="M5 17h13l5 6h15v24H5z"/>
+  <path fill="#ffdf99" d="M6 28h33l-5 20H4z"/>
+  <path fill="#fff" d="m42 24 10-8h5v32H46v-5h5V25l-6 4z"/>
+</svg>
