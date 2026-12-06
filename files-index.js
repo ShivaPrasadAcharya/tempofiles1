@@ -1,6 +1,26 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T13:48:09.942414+00:00",
+  "generatedAt": "2026-12-06T13:50:46.701067+00:00",
   "files": [
+    {
+      "path": "Files/docs/दुषित शेषपछिको वकसपत्र बदर-SC.docx",
+      "folder": "docs",
+      "name": "दुषित शेषपछिको वकसपत्र बदर-SC.docx",
+      "extension": "docx",
+      "size": 97586,
+      "updatedAt": "2026-12-06T19:35:35+05:45",
+      "uploadedAt": "2026-12-06T19:35:35+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/दूषित शेषपछिको बकसपत्र दा.खा.निर्णय बदर.docx",
+      "folder": "docs",
+      "name": "दूषित शेषपछिको बकसपत्र दा.खा.निर्णय बदर.docx",
+      "extension": "docx",
+      "size": 79716,
+      "updatedAt": "2026-12-06T19:35:35+05:45",
+      "uploadedAt": "2026-12-06T19:35:35+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/images/20261204_174201.heic",
       "folder": "images",
