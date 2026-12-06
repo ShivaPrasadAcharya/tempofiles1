@@ -1,6 +1,16 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T14:28:15.203253+00:00",
+  "generatedAt": "2026-12-06T18:23:37.427699+00:00",
   "files": [
+    {
+      "path": "Files/docs/dn148.ठहरको मस्यौदा-०८२–CP–४३५६.docx",
+      "folder": "docs",
+      "name": "dn148.ठहरको मस्यौदा-०८२–CP–४३५६.docx",
+      "extension": "docx",
+      "size": 17751,
+      "updatedAt": "2026-12-07T00:08:26+05:45",
+      "uploadedAt": "2026-12-07T00:08:26+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/images/20261204_174201.heic",
       "folder": "images",
