@@ -1,16 +1,6 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T14:27:45.359119+00:00",
+  "generatedAt": "2026-12-06T14:28:15.203253+00:00",
   "files": [
-    {
-      "path": "Files/docs/दूषित शेषपछिको बकसपत्र दा.खा.निर्णय बदर.docx",
-      "folder": "docs",
-      "name": "दूषित शेषपछिको बकसपत्र दा.खा.निर्णय बदर.docx",
-      "extension": "docx",
-      "size": 79716,
-      "updatedAt": "2026-12-06T19:35:35+05:45",
-      "uploadedAt": "2026-12-06T19:35:35+05:45",
-      "remarks": ""
-    },
     {
       "path": "Files/images/20261204_174201.heic",
       "folder": "images",
