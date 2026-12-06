@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T19:20:45.333063+00:00",
+  "generatedAt": "2026-12-06T19:22:00.047441+00:00",
   "files": [
     {
       "path": "Files/docs/dn148.ठहर_अन्तिम-V2.rtf",
@@ -309,6 +309,16 @@ window.RAYA_INDEX = {
       "size": 17704,
       "updatedAt": "2026-12-07T01:05:35+05:45",
       "uploadedAt": "2026-12-07T01:05:35+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn149. complete ठहर.txt",
+      "folder": "images",
+      "name": "dn149. complete ठहर.txt",
+      "extension": "txt",
+      "size": 4965,
+      "updatedAt": "2026-12-07T01:06:49+05:45",
+      "uploadedAt": "2026-12-07T01:06:49+05:45",
       "remarks": ""
     },
     {
