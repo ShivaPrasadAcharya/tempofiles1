@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-07T01:37:48.150071+00:00",
+  "generatedAt": "2026-12-07T13:30:43.906929+00:00",
   "files": [
     {
       "path": "Files/docs/dn148.ठहर_अन्तिम-V2.rtf",
@@ -299,6 +299,136 @@ window.RAYA_INDEX = {
       "size": 2741985,
       "updatedAt": "2026-12-06T19:31:00+05:45",
       "uploadedAt": "2026-12-06T19:31:00+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091600.heic",
+      "folder": "images",
+      "name": "20261207_091600.heic",
+      "extension": "heic",
+      "size": 2812353,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091610.heic",
+      "folder": "images",
+      "name": "20261207_091610.heic",
+      "extension": "heic",
+      "size": 2309788,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091619.heic",
+      "folder": "images",
+      "name": "20261207_091619.heic",
+      "extension": "heic",
+      "size": 2378590,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091625.heic",
+      "folder": "images",
+      "name": "20261207_091625.heic",
+      "extension": "heic",
+      "size": 2220426,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091634.heic",
+      "folder": "images",
+      "name": "20261207_091634.heic",
+      "extension": "heic",
+      "size": 2146006,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091642.heic",
+      "folder": "images",
+      "name": "20261207_091642.heic",
+      "extension": "heic",
+      "size": 1568529,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091708.heic",
+      "folder": "images",
+      "name": "20261207_091708.heic",
+      "extension": "heic",
+      "size": 2513623,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091724.heic",
+      "folder": "images",
+      "name": "20261207_091724.heic",
+      "extension": "heic",
+      "size": 2862818,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091728.heic",
+      "folder": "images",
+      "name": "20261207_091728.heic",
+      "extension": "heic",
+      "size": 2896069,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091738.heic",
+      "folder": "images",
+      "name": "20261207_091738.heic",
+      "extension": "heic",
+      "size": 2901967,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091743.heic",
+      "folder": "images",
+      "name": "20261207_091743.heic",
+      "extension": "heic",
+      "size": 2893625,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_091749.heic",
+      "folder": "images",
+      "name": "20261207_091749.heic",
+      "extension": "heic",
+      "size": 2729918,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_094744.heic",
+      "folder": "images",
+      "name": "20261207_094744.heic",
+      "extension": "heic",
+      "size": 2884090,
+      "updatedAt": "2026-12-07T19:15:15+05:45",
+      "uploadedAt": "2026-12-07T19:15:15+05:45",
       "remarks": ""
     },
     {
