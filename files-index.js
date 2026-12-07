@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-07T13:30:43.906929+00:00",
+  "generatedAt": "2026-12-07T13:32:47.242443+00:00",
   "files": [
     {
       "path": "Files/docs/dn148.ठहर_अन्तिम-V2.rtf",
@@ -429,6 +429,126 @@ window.RAYA_INDEX = {
       "size": 2884090,
       "updatedAt": "2026-12-07T19:15:15+05:45",
       "uploadedAt": "2026-12-07T19:15:15+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_094753.heic",
+      "folder": "images",
+      "name": "20261207_094753.heic",
+      "extension": "heic",
+      "size": 2506008,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_094809.heic",
+      "folder": "images",
+      "name": "20261207_094809.heic",
+      "extension": "heic",
+      "size": 3037699,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_094830.heic",
+      "folder": "images",
+      "name": "20261207_094830.heic",
+      "extension": "heic",
+      "size": 2701847,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_094947.heic",
+      "folder": "images",
+      "name": "20261207_094947.heic",
+      "extension": "heic",
+      "size": 2049630,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095008.heic",
+      "folder": "images",
+      "name": "20261207_095008.heic",
+      "extension": "heic",
+      "size": 1958002,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095105.heic",
+      "folder": "images",
+      "name": "20261207_095105.heic",
+      "extension": "heic",
+      "size": 2663255,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095113.heic",
+      "folder": "images",
+      "name": "20261207_095113.heic",
+      "extension": "heic",
+      "size": 2456977,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095137.heic",
+      "folder": "images",
+      "name": "20261207_095137.heic",
+      "extension": "heic",
+      "size": 2442219,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095219.heic",
+      "folder": "images",
+      "name": "20261207_095219.heic",
+      "extension": "heic",
+      "size": 2322096,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095231.heic",
+      "folder": "images",
+      "name": "20261207_095231.heic",
+      "extension": "heic",
+      "size": 2647753,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095508.heic",
+      "folder": "images",
+      "name": "20261207_095508.heic",
+      "extension": "heic",
+      "size": 3006932,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/20261207_095518.heic",
+      "folder": "images",
+      "name": "20261207_095518.heic",
+      "extension": "heic",
+      "size": 3309042,
+      "updatedAt": "2026-12-07T19:17:17+05:45",
+      "uploadedAt": "2026-12-07T19:17:17+05:45",
       "remarks": ""
     },
     {
