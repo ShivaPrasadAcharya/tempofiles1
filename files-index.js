@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T19:22:00.047441+00:00",
+  "generatedAt": "2026-12-07T01:37:48.150071+00:00",
   "files": [
     {
       "path": "Files/docs/dn148.ठहर_अन्तिम-V2.rtf",
@@ -339,6 +339,16 @@ window.RAYA_INDEX = {
       "size": 79716,
       "updatedAt": "2026-12-06T19:32:58+05:45",
       "uploadedAt": "2026-12-06T19:32:58+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/हदम्यादको निरूपण दुवै मुद्दा-v1.txt",
+      "folder": "images",
+      "name": "हदम्यादको निरूपण दुवै मुद्दा-v1.txt",
+      "extension": "txt",
+      "size": 11617,
+      "updatedAt": "2026-12-07T07:22:37+05:45",
+      "uploadedAt": "2026-12-07T07:22:37+05:45",
       "remarks": ""
     }
   ]
